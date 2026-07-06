@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="50%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Icon -->
+  <path d="M70 240 V70 L230 230 V240 H170 V140 L70 240 Z" fill="url(#g1)"/>
+  <path d="M230 240 V120 H290 V240 Z" fill="url(#g1)"/>
+
+  <!-- Candles -->
+  <rect x="170" y="110" width="12" height="60" fill="#22C55E"/>
+  <line x1="176" y1="90" x2="176" y2="180" stroke="#22C55E" stroke-width="3"/>
+  <rect x="200" y="90" width="12" height="70" fill="#EF4444"/>
+  <line x1="206" y1="70" x2="206" y2="180" stroke="#EF4444" stroke-width="3"/>
+  <rect x="230" y="70" width="12" height="60" fill="#22C55E"/>
+  <line x1="236" y1="50" x2="236" y2="150" stroke="#22C55E" stroke-width="3"/>
+
+  <!-- Arrow -->
+  <path d="M150 220 L290 70 L285 105 L340 45 L315 120 L305 100 L170 240 Z" fill="url(#arrow)"/>
+
+  <!-- Text -->
+  <text x="380" y="155" font-size="100" font-family="Poppins,Arial,sans-serif" font-weight="700" fill="#2563EB">Nex</text>
+  <text x="620" y="155" font-size="100" font-family="Poppins,Arial,sans-serif" font-weight="700" fill="url(#g2)">Trade</text>
+
+  <line x1="390" y1="200" x2="500" y2="200" stroke="#94A3B8" stroke-width="3"/>
+  <text x="520" y="208" font-size="28" font-family="Poppins,Arial,sans-serif" letter-spacing="3" fill="#94A3B8">
+    TRADE SMART. GROW FAST.
+  </text>
+  <line x1="1010" y1="200" x2="1120" y2="200" stroke="#94A3B8" stroke-width="3"/>
+</svg>

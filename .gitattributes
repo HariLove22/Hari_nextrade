@@ -1,0 +1,50 @@
+# Normalize line endings to LF across the repo.
+# This project runs on Linux/Docker, where CRLF can break shell scripts,
+# Dockerfiles and entrypoints — so keep everything LF, on every OS.
+* text=auto eol=lf
+
+# Shell / config that MUST stay LF
+*.sh      text eol=lf
+*.bash    text eol=lf
+Dockerfile text eol=lf
+*.yml     text eol=lf
+*.yaml    text eol=lf
+*.env     text eol=lf
+
+# Common source/text types (LF)
+*.ts   text eol=lf
+*.tsx  text eol=lf
+*.js   text eol=lf
+*.jsx  text eol=lf
+*.mjs  text eol=lf
+*.cjs  text eol=lf
+*.json text eol=lf
+*.css  text eol=lf
+*.scss text eol=lf
+*.html text eol=lf
+*.md   text eol=lf
+*.py   text eol=lf
+*.sql  text eol=lf
+*.svg  text eol=lf
+
+# Binary files — never touch line endings
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.webp binary
+*.avif binary
+*.woff  binary
+*.woff2 binary
+*.ttf  binary
+*.otf  binary
+*.eot  binary
+*.mp4  binary
+*.mov  binary
+*.webm binary
+*.mp3  binary
+*.pdf  binary
+*.zip  binary
+*.gz   binary
+*.apk  binary
