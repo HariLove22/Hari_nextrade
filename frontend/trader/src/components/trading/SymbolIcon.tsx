@@ -91,12 +91,12 @@ function fallbackGradient(symbol: string): string {
   const gradients = [
     'from-slate-500 to-slate-700',
     'from-indigo-500 to-purple-700',
-    'from-emerald-500 to-teal-700',
+    'from-violet-500 to-violet-700',
     'from-rose-500 to-pink-700',
     'from-orange-500 to-red-700',
     'from-sky-500 to-blue-700',
     'from-violet-500 to-fuchsia-700',
-    'from-lime-500 to-emerald-700',
+    'from-violet-500 to-violet-700',
   ];
   let hash = 0;
   for (let i = 0; i < symbol.length; i++) hash = (hash * 31 + symbol.charCodeAt(i)) >>> 0;

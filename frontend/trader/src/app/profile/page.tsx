@@ -291,7 +291,7 @@ export default function ProfilePage() {
                     >
                       <Icon size={14} className="shrink-0 opacity-90" />
                       {active ? (
-                        <span className="relative inline-block animate-wallet-main-tab-text drop-shadow-[0_0_16px_rgba(34,197,94,0.6)] truncate">
+                        <span className="relative inline-block animate-wallet-main-tab-text drop-shadow-[0_0_16px_rgba(124,58,237,0.6)] truncate">
                           {t.label}
                         </span>
                       ) : (
@@ -562,12 +562,12 @@ export default function ProfilePage() {
                             <div className="h-3 flex items-center px-2 gap-1" style={{ background: '#111' }}>
                               <span className="w-1.5 h-1.5 rounded-full bg-red-500" />
                               <span className="w-1.5 h-1.5 rounded-full bg-yellow-500" />
-                              <span className="w-1.5 h-1.5 rounded-full bg-green-500" />
+                              <span className="w-1.5 h-1.5 rounded-full bg-violet-500" />
                             </div>
                             <div className="flex h-[calc(100%-12px)]">
                               <div className="w-1/4 border-r" style={{ borderColor: '#2a2a2a', background: '#0d0d0d' }} />
                               <div className="flex-1 p-1.5">
-                                <div className="h-1.5 w-3/4 rounded-full mb-1" style={{ background: '#22c55e' }} />
+                                <div className="h-1.5 w-3/4 rounded-full mb-1" style={{ background: '#7C3AED' }} />
                                 <div className="h-1 w-1/2 rounded-full" style={{ background: '#333' }} />
                               </div>
                             </div>
@@ -599,7 +599,7 @@ export default function ProfilePage() {
                             <div className="h-3 flex items-center px-2 gap-1" style={{ background: '#f9fafb' }}>
                               <span className="w-1.5 h-1.5 rounded-full bg-red-400" />
                               <span className="w-1.5 h-1.5 rounded-full bg-yellow-400" />
-                              <span className="w-1.5 h-1.5 rounded-full bg-green-400" />
+                              <span className="w-1.5 h-1.5 rounded-full bg-violet-400" />
                             </div>
                             <div className="flex h-[calc(100%-12px)]">
                               <div className="w-1/4 border-r" style={{ borderColor: '#e5e7eb', background: '#f9fafb' }} />

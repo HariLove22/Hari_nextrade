@@ -109,11 +109,11 @@ function AdvancedChartInner() {
       ],
       overrides: {
         'mainSeriesProperties.style': 1, // candles
-        'mainSeriesProperties.candleStyle.upColor': '#26a69a',
+        'mainSeriesProperties.candleStyle.upColor': '#7C3AED',
         'mainSeriesProperties.candleStyle.downColor': '#ef5350',
-        'mainSeriesProperties.candleStyle.borderUpColor': '#26a69a',
+        'mainSeriesProperties.candleStyle.borderUpColor': '#7C3AED',
         'mainSeriesProperties.candleStyle.borderDownColor': '#ef5350',
-        'mainSeriesProperties.candleStyle.wickUpColor': '#26a69a',
+        'mainSeriesProperties.candleStyle.wickUpColor': '#7C3AED',
         'mainSeriesProperties.candleStyle.wickDownColor': '#ef5350',
         'paneProperties.background': tvTheme === 'dark' ? '#0d0d0d' : '#ffffff',
         'paneProperties.backgroundType': 'solid',

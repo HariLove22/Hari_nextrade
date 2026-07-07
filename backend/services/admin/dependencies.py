@@ -84,6 +84,28 @@ async def get_current_admin(
     return admin
 
 
+async def resolve_admin_permissions(admin: User, db: AsyncSession) -> set:
+    """Return the effective permission set for an admin/employee.
+
+    A returned set containing '*' means the admin has every permission
+    (full admins and super-admins). Used by aggregate endpoints (e.g. the
+    notifications feed) that need to include/exclude categories per permission
+    rather than gate the whole request on a single permission.
+    """
+    if admin.role in ("admin", "super_admin"):
+        return {"*"}
+
+    result = await db.execute(
+        select(Employee).where(Employee.user_id == admin.id, Employee.is_active == True)
+    )
+    employee = result.scalar_one_or_none()
+    if employee:
+        role_perms = EMPLOYEE_ROLE_PERMISSIONS.get(employee.role, set())
+        extra = set(employee.extra_permissions or [])
+        return role_perms | extra
+    return set()
+
+
 def require_permission(permission: str):
     """FastAPI dependency factory that checks if the current admin has the required permission."""
     async def _check(

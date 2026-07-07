@@ -147,8 +147,8 @@ export default function AlgoConnectorPage() {
                     {selected.has_key ? (
                       <div className="rounded-lg border border-border-primary bg-bg-secondary/50 p-4 space-y-3">
                         <div className="flex items-center gap-2 mb-1">
-                          <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-                          <span className="text-xs font-semibold text-green-500">Connected</span>
+                          <div className="w-2 h-2 rounded-full bg-violet-500 animate-pulse" />
+                          <span className="text-xs font-semibold text-violet-500">Connected</span>
                         </div>
                         <div>
                           <label className="text-xs text-text-tertiary block mb-1.5">API Key</label>
@@ -159,7 +159,7 @@ export default function AlgoConnectorPage() {
                               className={clsx(
                                 'px-3 py-2.5 rounded-lg border text-xs font-medium transition-all',
                                 copied === 'key'
-                                  ? 'border-green-500/40 bg-green-500/10 text-green-500'
+                                  ? 'border-violet-500/40 bg-violet-500/10 text-violet-500'
                                   : 'border-border-primary bg-card text-text-secondary hover:text-text-primary hover:border-accent/40',
                               )}
                             >
@@ -184,7 +184,7 @@ export default function AlgoConnectorPage() {
                               className={clsx(
                                 'px-3 py-2.5 rounded-lg border text-xs font-medium transition-all',
                                 copied === 'secret'
-                                  ? 'border-green-500/40 bg-green-500/10 text-green-500'
+                                  ? 'border-violet-500/40 bg-violet-500/10 text-violet-500'
                                   : 'border-border-primary bg-card text-text-secondary hover:text-text-primary hover:border-accent/40',
                               )}
                             >
@@ -247,7 +247,7 @@ export default function AlgoConnectorPage() {
                       className="w-full flex items-center justify-between px-5 py-3 hover:bg-bg-hover/50 transition-colors text-left"
                     >
                       <div className="flex items-center gap-3 min-w-0">
-                        <div className="w-2 h-2 rounded-full bg-green-500 shrink-0" />
+                        <div className="w-2 h-2 rounded-full bg-violet-500 shrink-0" />
                         <span className="text-sm font-medium text-text-primary">{a.account_number}</span>
                         <span className="text-xs text-text-tertiary">{a.account_type}</span>
                         {a.is_demo && <span className="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-amber-500/15 text-amber-500">DEMO</span>}
@@ -268,7 +268,7 @@ export default function AlgoConnectorPage() {
                               className={clsx(
                                 'px-2.5 py-2 rounded-lg border text-xs transition-all',
                                 copied === `list-key-${a.account_id}`
-                                  ? 'border-green-500/40 bg-green-500/10 text-green-500'
+                                  ? 'border-violet-500/40 bg-violet-500/10 text-violet-500'
                                   : 'border-border-primary text-text-tertiary hover:text-text-primary',
                               )}
                             >
@@ -293,7 +293,7 @@ export default function AlgoConnectorPage() {
                               className={clsx(
                                 'px-2.5 py-2 rounded-lg border text-xs transition-all',
                                 copied === `list-secret-copy-${a.account_id}`
-                                  ? 'border-green-500/40 bg-green-500/10 text-green-500'
+                                  ? 'border-violet-500/40 bg-violet-500/10 text-violet-500'
                                   : 'border-border-primary text-text-tertiary hover:text-text-primary',
                               )}
                             >
@@ -338,7 +338,7 @@ export default function AlgoConnectorPage() {
                       className={clsx(
                         'px-3 py-2.5 rounded-lg border text-xs font-medium transition-all shrink-0',
                         copied === 'modal-key'
-                          ? 'border-green-500/40 bg-green-500/10 text-green-500'
+                          ? 'border-violet-500/40 bg-violet-500/10 text-violet-500'
                           : 'border-border-primary bg-card text-text-secondary hover:text-text-primary hover:border-accent/40',
                       )}
                     >
@@ -355,7 +355,7 @@ export default function AlgoConnectorPage() {
                       className={clsx(
                         'px-3 py-2.5 rounded-lg border text-xs font-medium transition-all shrink-0',
                         copied === 'modal-secret'
-                          ? 'border-green-500/40 bg-green-500/10 text-green-500'
+                          ? 'border-violet-500/40 bg-violet-500/10 text-violet-500'
                           : 'border-border-primary bg-card text-text-secondary hover:text-text-primary hover:border-accent/40',
                       )}
                     >
@@ -371,7 +371,7 @@ export default function AlgoConnectorPage() {
                   className={clsx(
                     'py-2.5 rounded-lg border text-xs font-semibold transition-all',
                     copied === 'modal-both'
-                      ? 'border-green-500/40 bg-green-500/10 text-green-500'
+                      ? 'border-violet-500/40 bg-violet-500/10 text-violet-500'
                       : 'border-accent/30 bg-accent/8 text-accent hover:bg-accent/15',
                   )}
                 >

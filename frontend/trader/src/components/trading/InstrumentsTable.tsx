@@ -374,10 +374,10 @@ export default function InstrumentsTable({ onExitMarkets, onViewNews }: Instrume
                   className={clsx(
                     'text-right text-[13px] font-mono font-semibold tabular-nums tracking-tight',
                     bFlash === 'up'
-                      ? 'text-[#22c55e]'
+                      ? 'text-[#7C3AED]'
                       : bFlash === 'down'
                         ? 'text-[#ef5350]'
-                        : 'text-[#22c55e]',
+                        : 'text-[#7C3AED]',
                   )}
                 >
                   {tick ? tick.bid.toFixed(digits) : '—'}
@@ -388,10 +388,10 @@ export default function InstrumentsTable({ onExitMarkets, onViewNews }: Instrume
                   className={clsx(
                     'text-right text-[13px] font-mono font-semibold tabular-nums tracking-tight',
                     aFlash === 'up'
-                      ? 'text-[#22c55e]'
+                      ? 'text-[#7C3AED]'
                       : aFlash === 'down'
                         ? 'text-[#ef5350]'
-                        : 'text-[#22c55e]',
+                        : 'text-[#7C3AED]',
                   )}
                 >
                   {tick ? tick.ask.toFixed(digits) : '—'}

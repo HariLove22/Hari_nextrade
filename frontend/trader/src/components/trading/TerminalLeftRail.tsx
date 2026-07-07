@@ -75,7 +75,7 @@ function RailBtn({
       className={clsx(
         'w-9 h-9 rounded-md flex items-center justify-center transition-colors shrink-0',
         active
-          ? 'bg-accent/15 text-accent shadow-[inset_0_0_0_1px_rgba(34,197,94,0.25)]'
+          ? 'bg-accent/15 text-accent shadow-[inset_0_0_0_1px_rgba(124,58,237,0.25)]'
           : 'text-text-tertiary hover:text-text-primary hover:bg-bg-hover',
       )}
     >
@@ -119,7 +119,7 @@ export default function TerminalLeftRail({
 
   const statusDot = clsx(
     'w-2 h-2 rounded-full',
-    wsStatus === 'connected' && 'bg-emerald-500 shadow-[0_0_6px_rgba(16,185,129,0.6)]',
+    wsStatus === 'connected' && 'bg-violet-500 shadow-[0_0_6px_rgba(124,58,237,0.6)]',
     wsStatus === 'connecting' && 'bg-amber-500 animate-pulse',
     wsStatus === 'disconnected' && 'bg-red-500/90',
   );

@@ -540,7 +540,7 @@ function PortfolioPageContent() {
 
       <DashboardShell mainClassName="flex items-center justify-center bg-[#050505]">
         <div className="flex flex-col items-center gap-3 py-12">
-          <div className="w-8 h-8 border-2 border-[#22c55e] border-t-transparent rounded-full animate-spin" />
+          <div className="w-8 h-8 border-2 border-[#7C3AED] border-t-transparent rounded-full animate-spin" />
           <span className="text-sm text-[#888]">Loading portfolio...</span>
         </div>
       </DashboardShell>
@@ -585,16 +585,16 @@ function PortfolioPageContent() {
         {invalidAccountParam ? (
           <div className="rounded-xl border border-amber-500/35 bg-amber-500/10 px-4 py-3 text-sm text-text-primary">
             Invalid account id in the URL — showing your full portfolio.{' '}
-            <Link href="/portfolio" className="font-semibold text-[#22c55e] underline underline-offset-2 hover:text-[#16a34a]">
+            <Link href="/portfolio" className="font-semibold text-[#7C3AED] underline underline-offset-2 hover:text-[#6D28D9]">
               Reset
             </Link>
           </div>
         ) : null}
 
         {validAccountId ? (
-          <div className="rounded-xl border border-[#22c55e]/30 bg-[#22c55e]/10 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+          <div className="rounded-xl border border-[#7C3AED]/30 bg-[#7C3AED]/10 px-4 py-3 flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="text-[10px] font-bold uppercase tracking-wider text-[#22c55e]">Account scope</p>
+              <p className="text-[10px] font-bold uppercase tracking-wider text-[#7C3AED]">Account scope</p>
               <p className="text-sm text-text-primary mt-0.5">
                 Journal and trade list for{' '}
                 <span className="font-mono font-semibold">
@@ -604,7 +604,7 @@ function PortfolioPageContent() {
             </div>
             <Link
               href="/portfolio"
-              className="text-xs font-semibold text-[#22c55e] hover:text-[#16a34a] underline underline-offset-2 shrink-0"
+              className="text-xs font-semibold text-[#7C3AED] hover:text-[#6D28D9] underline underline-offset-2 shrink-0"
             >
               View all accounts
             </Link>
@@ -980,7 +980,7 @@ function PortfolioPageContent() {
                       className={clsx(
                         'min-w-[32px] h-8 px-2 rounded-md text-xs font-semibold transition-colors border',
                         n === page
-                          ? 'bg-[#22c55e] text-text-inverse border-[#22c55e]'
+                          ? 'bg-[#7C3AED] text-text-inverse border-[#7C3AED]'
                           : 'bg-bg-card text-text-secondary border-border-primary hover:bg-bg-hover',
                       )}
                     >
@@ -1018,7 +1018,7 @@ export default function PortfolioPage() {
       fallback={(
         <DashboardShell mainClassName="flex items-center justify-center bg-[#050505]">
           <div className="flex flex-col items-center gap-3 py-12">
-            <div className="w-8 h-8 border-2 border-[#22c55e] border-t-transparent rounded-full animate-spin" />
+            <div className="w-8 h-8 border-2 border-[#7C3AED] border-t-transparent rounded-full animate-spin" />
             <span className="text-sm text-[#888]">Loading portfolio...</span>
           </div>
         </DashboardShell>

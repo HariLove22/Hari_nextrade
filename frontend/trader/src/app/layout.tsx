@@ -63,7 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 success: {
                   duration: 1500,
                   className: 'nextrades-hot-toast',
-                  iconTheme: { primary: '#22c55e', secondary: 'var(--toast-bg)' },
+                  iconTheme: { primary: '#7C3AED', secondary: 'var(--toast-bg)' },
                 },
                 error: {
                   duration: 2500,

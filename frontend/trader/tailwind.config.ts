@@ -37,11 +37,11 @@ const config: Config = {
           inverse: 'var(--text-inverse)',
         },
         buy: {
-          DEFAULT: '#22c55e',
-          light: '#4ade80',
-          dark: '#16a34a',
-          bg: 'rgba(34,197,94,0.1)',
-          glow: 'rgba(34,197,94,0.22)',
+          DEFAULT: '#7C3AED',
+          light: '#a855f7',
+          dark: '#6D28D9',
+          bg: 'rgba(124,58,237,0.1)',
+          glow: 'rgba(124,58,237,0.22)',
         },
         sell: {
           DEFAULT: '#ef4444',
@@ -61,7 +61,7 @@ const config: Config = {
           light: '#a855f7',
           dark: '#6D28D9',
         },
-        success: '#16a34a',
+        success: '#7C3AED',
         warning: '#FFB300',
         info: '#29B6F6',
         danger: '#FF1744',
@@ -69,7 +69,7 @@ const config: Config = {
           red: '#FF6B6B',
           orange: '#FFA94D',
           yellow: '#FFD43B',
-          green: '#69DB7C',
+          green: '#9775FA',
           blue: '#4DABF7',
           purple: '#9775FA',
           pink: '#F06595',
@@ -128,30 +128,30 @@ const config: Config = {
         fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
         slideUp: { '0%': { opacity: '0', transform: 'translateY(8px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
         slideDown: { '0%': { opacity: '0', transform: 'translateY(-8px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
-        flashBlue: { '0%': { backgroundColor: 'rgba(34,197,94,0.22)' }, '100%': { backgroundColor: 'transparent' } },
+        flashBlue: { '0%': { backgroundColor: 'rgba(124,58,237,0.22)' }, '100%': { backgroundColor: 'transparent' } },
         flashRed: { '0%': { backgroundColor: 'rgba(239,68,68,0.2)' }, '100%': { backgroundColor: 'transparent' } },
-        glowPulse: { '0%, 100%': { boxShadow: '0 0 20px rgba(34,197,94,0.18)' }, '50%': { boxShadow: '0 0 40px rgba(34,197,94,0.32)' } },
+        glowPulse: { '0%, 100%': { boxShadow: '0 0 20px rgba(124,58,237,0.18)' }, '50%': { boxShadow: '0 0 40px rgba(124,58,237,0.32)' } },
         float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-10px)' } },
         shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
         walletNeonTabGlow: {
           '0%, 100%': {
             boxShadow:
-              '0 -1px 20px rgba(34, 197, 94, 0.22), 0 0 32px rgba(34, 197, 94, 0.12), inset 0 0 24px rgba(34, 197, 94, 0.04)',
+              '0 -1px 20px rgba(124, 58, 237, 0.22), 0 0 32px rgba(124, 58, 237, 0.12), inset 0 0 24px rgba(124, 58, 237, 0.04)',
           },
           '50%': {
             boxShadow:
-              '0 -1px 36px rgba(34, 197, 94, 0.45), 0 0 52px rgba(34, 197, 94, 0.22), inset 0 0 32px rgba(34, 197, 94, 0.08)',
+              '0 -1px 36px rgba(124, 58, 237, 0.45), 0 0 52px rgba(124, 58, 237, 0.22), inset 0 0 32px rgba(124, 58, 237, 0.08)',
           },
         },
         /** Deposit / Withdraw main tabs — stronger pulsing glow */
         walletMainTabGlow: {
           '0%, 100%': {
             boxShadow:
-              '0 -6px 40px rgba(34, 197, 94, 0.38), 0 0 56px rgba(34, 197, 94, 0.2), inset 0 1px 0 rgba(34, 197, 94, 0.14)',
+              '0 -6px 40px rgba(124, 58, 237, 0.38), 0 0 56px rgba(124, 58, 237, 0.2), inset 0 1px 0 rgba(124, 58, 237, 0.14)',
           },
           '50%': {
             boxShadow:
-              '0 -10px 64px rgba(34, 197, 94, 0.62), 0 0 88px rgba(34, 197, 94, 0.32), inset 0 1px 0 rgba(34, 197, 94, 0.22)',
+              '0 -10px 64px rgba(124, 58, 237, 0.62), 0 0 88px rgba(124, 58, 237, 0.32), inset 0 1px 0 rgba(124, 58, 237, 0.22)',
           },
         },
         walletMainTabText: {
@@ -182,8 +182,8 @@ const config: Config = {
         'glow-blue': '0 0 20px rgba(124,58,237,0.30), 0 0 60px rgba(124,58,237,0.12)',
         'glow-brand': '0 0 20px rgba(124,58,237,0.32), 0 0 60px rgba(236,72,153,0.12)',
         'glow-red': '0 0 20px rgba(239,68,68,0.3), 0 0 60px rgba(239,68,68,0.1)',
-        'neon-green-sm': '0 0 20px rgba(34, 197, 94, 0.25), 0 0 48px rgba(34, 197, 94, 0.08)',
-        'neon-green-lg': '0 0 28px rgba(34, 197, 94, 0.4), 0 0 64px rgba(34, 197, 94, 0.15)',
+        'neon-green-sm': '0 0 20px rgba(124, 58, 237, 0.25), 0 0 48px rgba(124, 58, 237, 0.08)',
+        'neon-green-lg': '0 0 28px rgba(124, 58, 237, 0.4), 0 0 64px rgba(124, 58, 237, 0.15)',
       },
     },
   },

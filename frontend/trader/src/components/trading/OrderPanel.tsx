@@ -299,12 +299,12 @@ export default function OrderPanel() {
           <div className="flex items-center gap-1">
             <span
               className={clsx('font-bold', isTradingTerminal ? 'text-[9px]' : 'text-[10px]')}
-              style={{ color: marketStatus.isOpen ? '#22c55e' : '#f57c00' }}
+              style={{ color: marketStatus.isOpen ? '#7C3AED' : '#f57c00' }}
             >
               {marketStatus.isOpen ? 'OPEN' : 'CLOSED'}
             </span>
             {isConnected ? (
-              <Wifi size={isTradingTerminal ? 11 : 12} className="text-[#22c55e]" />
+              <Wifi size={isTradingTerminal ? 11 : 12} className="text-[#7C3AED]" />
             ) : (
               <WifiOff size={isTradingTerminal ? 11 : 12} className="text-[#f57c00]" />
             )}
@@ -341,7 +341,7 @@ export default function OrderPanel() {
                   color: orderTab === t ? 'var(--text-primary)' : 'var(--text-tertiary)',
                   borderBottom:
                     orderTab === t
-                      ? `2px solid ${isTradingTerminal ? '#2962FF' : '#22c55e'}`
+                      ? `2px solid ${isTradingTerminal ? '#2962FF' : '#7C3AED'}`
                       : '2px solid transparent',
                 }}
               >
@@ -371,13 +371,13 @@ export default function OrderPanel() {
                 onClick={() => setSide('buy')}
                 className={clsx(obPad, 'rounded-lg flex flex-col items-center justify-center transition-all duration-150 active:scale-[0.98]')}
                 style={{
-                  background: side === 'buy' ? 'rgba(34,197,94,0.15)' : 'var(--bg-secondary)',
-                  border: side === 'buy' ? '1px solid #22c55e' : '1px solid var(--border-primary)',
-                  color: side === 'buy' ? '#22c55e' : 'var(--text-secondary)',
+                  background: side === 'buy' ? 'rgba(124,58,237,0.15)' : 'var(--bg-secondary)',
+                  border: side === 'buy' ? '1px solid #7C3AED' : '1px solid var(--border-primary)',
+                  color: side === 'buy' ? '#7C3AED' : 'var(--text-secondary)',
                 }}
              >
                 <div className={clsx('font-bold uppercase tracking-wider', isTradingTerminal ? 'text-[10px] mb-0' : 'text-sm mb-0.5')}>Buy</div>
-                <div className={clsx('font-mono font-bold', isTradingTerminal ? 'text-[13px]' : 'text-[15px]', side === 'buy' && 'text-[#22c55e]')}>{tick ? tick.ask.toFixed(digits) : '---'}</div>
+                <div className={clsx('font-mono font-bold', isTradingTerminal ? 'text-[13px]' : 'text-[15px]', side === 'buy' && 'text-[#7C3AED]')}>{tick ? tick.ask.toFixed(digits) : '---'}</div>
                 <div className={clsx('text-text-tertiary', isTradingTerminal ? 'text-[8px] mt-0.5' : 'text-[9px] mt-1')}>Ask</div>
              </button>
           </div>
@@ -407,7 +407,7 @@ export default function OrderPanel() {
               <div
                 onClick={() => { setTpEnabled((p) => !p); if (tpEnabled) setTakeProfit(''); }}
                 className="w-8 h-[18px] rounded-full relative transition-colors cursor-pointer border border-border-primary"
-                style={{ background: tpEnabled ? '#22c55e' : 'var(--bg-secondary)' }}
+                style={{ background: tpEnabled ? '#7C3AED' : 'var(--bg-secondary)' }}
               >
                 <div className="absolute top-[3px] w-2.5 h-2.5 rounded-full bg-white transition-all shadow-sm" style={{ left: tpEnabled ? '18px' : '3px' }} />
               </div>
@@ -481,14 +481,14 @@ export default function OrderPanel() {
           {/* TP input */}
           {tpEnabled && (
             <div className="pt-2">
-              <span className="text-[10px] font-bold uppercase tracking-wider text-[#22c55e] mb-1.5 block">Take Profit</span>
+              <span className="text-[10px] font-bold uppercase tracking-wider text-[#7C3AED] mb-1.5 block">Take Profit</span>
               <input
                 type="number"
                 value={takeProfit}
                 onChange={(e) => setTakeProfit(e.target.value)}
                 step={execPrice > 100 ? 0.01 : 0.00001}
                 placeholder={`e.g. ${(execPrice * (side === 'buy' ? 1.02 : 0.98)).toFixed(digits)}`}
-                className="w-full text-sm font-mono py-2.5 px-3 rounded-lg focus:outline-none bg-bg-secondary border border-[#22c55e]/30 text-[#22c55e]"
+                className="w-full text-sm font-mono py-2.5 px-3 rounded-lg focus:outline-none bg-bg-secondary border border-[#7C3AED]/30 text-[#7C3AED]"
               />
             </div>
           )}
@@ -500,8 +500,8 @@ export default function OrderPanel() {
                 {[
                   { label: 'Exec. Price', value: execPrice > 0 ? execPrice.toFixed(digits) : '—', color: 'var(--text-primary)' },
                   { label: 'Margin Required', value: `$${marginRequired.toFixed(2)}`, color: !hasEnoughMargin ? '#ef5350' : 'var(--text-secondary)' },
-                  { label: 'Free Margin', value: `$${freeMargin.toFixed(2)}`, color: !hasEnoughMargin ? '#ef5350' : '#22c55e' },
-                  { label: 'Feed', value: isConnected ? '● Connected' : '○ Disconnected', color: isConnected ? '#22c55e' : '#f57c00' },
+                  { label: 'Free Margin', value: `$${freeMargin.toFixed(2)}`, color: !hasEnoughMargin ? '#ef5350' : '#7C3AED' },
+                  { label: 'Feed', value: isConnected ? '● Connected' : '○ Disconnected', color: isConnected ? '#7C3AED' : '#f57c00' },
                 ].map((row) => (
                   <div key={row.label} className="flex items-center justify-between">
                     <span className="text-[11px] text-text-tertiary">{row.label}</span>
@@ -521,9 +521,9 @@ export default function OrderPanel() {
                 disabled={!hasEnoughMargin || !activeAccount || (orderTab === 'market' && !marketStatus.isOpen)}
                 className="w-full py-4 rounded-xl text-[15px] font-black tracking-wide uppercase transition-transform duration-75 disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.96]"
                 style={{
-                  background: side === 'buy' ? '#22c55e' : '#ef5350',
+                  background: side === 'buy' ? '#7C3AED' : '#ef5350',
                   color: '#fff',
-                  boxShadow: side === 'buy' ? '0 4px 20px rgba(34,197,94,0.2)' : '0 4px 20px rgba(239,83,80,0.2)',
+                  boxShadow: side === 'buy' ? '0 4px 20px rgba(124,58,237,0.2)' : '0 4px 20px rgba(239,83,80,0.2)',
                 }}
               >
                 {`${side === 'buy' ? 'Buy' : 'Sell'} ${selectedSymbol}`}
@@ -548,11 +548,11 @@ export default function OrderPanel() {
             </div>
             <div className="flex items-center justify-between gap-1 px-1 text-[9px] text-text-tertiary">
               <span className="truncate">Mrgn ${marginRequired.toFixed(2)}</span>
-              <span className={clsx('shrink-0 font-mono', hasEnoughMargin ? 'text-[#22c55e]' : 'text-[#ef5350]')}>
+              <span className={clsx('shrink-0 font-mono', hasEnoughMargin ? 'text-[#7C3AED]' : 'text-[#ef5350]')}>
                 Free ${freeMargin.toFixed(2)}
               </span>
               <span
-                className={clsx('shrink-0 font-mono', isConnected ? 'text-[#22c55e]' : 'text-[#f57c00]')}
+                className={clsx('shrink-0 font-mono', isConnected ? 'text-[#7C3AED]' : 'text-[#f57c00]')}
                 title={isConnected ? 'Feed connected' : 'Feed disconnected'}
               >
                 {isConnected ? '●' : '○'}
@@ -567,9 +567,9 @@ export default function OrderPanel() {
               disabled={!hasEnoughMargin || !activeAccount || (orderTab === 'market' && !marketStatus.isOpen)}
               className="w-full py-2.5 rounded-lg text-sm font-black tracking-wide uppercase transition-transform duration-75 disabled:opacity-50 disabled:cursor-not-allowed active:scale-[0.96]"
               style={{
-                background: side === 'buy' ? '#22c55e' : '#ef5350',
+                background: side === 'buy' ? '#7C3AED' : '#ef5350',
                 color: '#fff',
-                boxShadow: side === 'buy' ? '0 2px 12px rgba(34,197,94,0.2)' : '0 2px 12px rgba(239,83,80,0.2)',
+                boxShadow: side === 'buy' ? '0 2px 12px rgba(124,58,237,0.2)' : '0 2px 12px rgba(239,83,80,0.2)',
               }}
             >
               {`${side === 'buy' ? 'Buy' : 'Sell'} ${selectedSymbol}`}
@@ -672,7 +672,7 @@ function LeveragePicker({
                 className={clsx(
                   'w-full text-left px-2 py-1 text-[11px] font-mono transition-colors',
                   v === account.leverage
-                    ? 'bg-[#22c55e]/15 text-[#22c55e] font-bold'
+                    ? 'bg-[#7C3AED]/15 text-[#7C3AED] font-bold'
                     : 'text-text-secondary hover:bg-bg-hover hover:text-text-primary',
                 )}
               >

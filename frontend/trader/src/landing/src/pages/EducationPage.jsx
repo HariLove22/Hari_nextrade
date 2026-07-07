@@ -133,7 +133,7 @@ export default function EducationPage() {
                         <span
                           className={`liquid-glass rounded-full px-3 py-1 text-xs font-body ${
                             w.type === "Live"
-                              ? "text-emerald-400"
+                              ? "text-violet-400"
                               : "text-foreground/65"
                           }`}
                         >

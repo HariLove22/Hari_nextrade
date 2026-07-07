@@ -7,7 +7,6 @@ import {
   useLocation,
 } from "react-router-dom";
 import { Navbar } from "@/components/Navbar";
-import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { WelcomeIntro } from "@/components/WelcomeIntro";
 import { initTilt } from "@/lib/tilt";
 
@@ -72,7 +71,6 @@ function Layout() {
       <main className={isHome ? "" : "pt-24"}>
         <Outlet />
       </main>
-      <WhatsAppFloat />
     </div>
   );
 }

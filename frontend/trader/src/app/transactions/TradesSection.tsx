@@ -729,9 +729,9 @@ function SummaryCard({
   valueColor?: string;
 }) {
   const colorMap = {
-    blue: { bg: 'rgba(34,197,94,0.04)', border: 'rgba(34,197,94,0.25)', text: 'text-[#22c55e]', grad: 'rgba(34,197,94,0.2)' },
+    blue: { bg: 'rgba(124,58,237,0.04)', border: 'rgba(124,58,237,0.25)', text: 'text-[#7C3AED]', grad: 'rgba(124,58,237,0.2)' },
     amber: { bg: 'rgba(245,158,11,0.04)', border: 'rgba(245,158,11,0.25)', text: 'text-amber-400', grad: 'rgba(245,158,11,0.2)' },
-    green: { bg: 'rgba(34,197,94,0.04)', border: 'rgba(34,197,94,0.25)', text: 'text-buy', grad: 'rgba(34,197,94,0.2)' },
+    green: { bg: 'rgba(124,58,237,0.04)', border: 'rgba(124,58,237,0.25)', text: 'text-buy', grad: 'rgba(124,58,237,0.2)' },
     red: { bg: 'rgba(239,68,68,0.04)', border: 'rgba(239,68,68,0.25)', text: 'text-sell', grad: 'rgba(239,68,68,0.2)' },
   }[color];
 

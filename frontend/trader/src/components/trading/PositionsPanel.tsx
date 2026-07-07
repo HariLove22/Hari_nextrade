@@ -186,7 +186,7 @@ function TerminalPositionStaticCard({
             <span
               className={clsx(
                 'text-[9px] font-extrabold uppercase px-1.5 py-0.5 rounded',
-                pos.side === 'buy' ? 'bg-[#22c55e]/18 text-[#22c55e]' : 'bg-[#ff5252]/18 text-[#ff5252]',
+                pos.side === 'buy' ? 'bg-[#7C3AED]/18 text-[#7C3AED]' : 'bg-[#ff5252]/18 text-[#ff5252]',
               )}
             >
               {pos.side}
@@ -199,7 +199,7 @@ function TerminalPositionStaticCard({
             className={clsx(
               'inline-block px-2 py-0.5 rounded text-[10px] font-mono font-bold tabular-nums border',
               pnl >= 0
-                ? 'bg-green-500/10 border-green-500/20 text-[#22c55e]'
+                ? 'bg-violet-500/10 border-violet-500/20 text-[#7C3AED]'
                 : 'bg-red-500/10 border-red-500/20 text-[#ff5252]',
             )}
           >
@@ -233,7 +233,7 @@ function TerminalPositionStaticCard({
               (priceDown ? (
                 <TrendingDown className="w-3 h-3 text-[#ff5252]" aria-hidden />
               ) : (
-                <TrendingUp className="w-3 h-3 text-[#22c55e]" aria-hidden />
+                <TrendingUp className="w-3 h-3 text-[#7C3AED]" aria-hidden />
               ))}
           </div>
         </div>
@@ -721,7 +721,7 @@ export default function PositionsPanel({ variant = 'default' }: PositionsPanelPr
                       <span
                         className={clsx(
                           'text-xs font-mono font-semibold tabular-nums leading-tight',
-                          totalPnl >= 0 ? 'text-[#22c55e]' : 'text-[#ef5350]',
+                          totalPnl >= 0 ? 'text-[#7C3AED]' : 'text-[#ef5350]',
                         )}
                       >
                         {totalPnl >= 0 ? '+' : ''}${totalPnl.toFixed(2)}
@@ -866,7 +866,7 @@ export default function PositionsPanel({ variant = 'default' }: PositionsPanelPr
                     className={clsx(
                       'flex-1 min-w-0 py-2.5 px-1 sm:px-2 text-[10px] sm:text-xs font-bold transition-colors border-b-2 -mb-px',
                       activeTab === tab.id
-                        ? clsx('text-text-primary border-[#22c55e]', 'bg-bg-secondary/70')
+                        ? clsx('text-text-primary border-[#7C3AED]', 'bg-bg-secondary/70')
                         : clsx(
                             'text-text-tertiary border-transparent hover:text-text-secondary',
                             'hover:bg-bg-hover/40',

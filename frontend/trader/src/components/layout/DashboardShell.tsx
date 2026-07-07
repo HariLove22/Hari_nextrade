@@ -1,7 +1,5 @@
 'use client';
 
-import Link from 'next/link';
-import { MessageSquare } from 'lucide-react';
 import { useShellStore } from '@/stores/shellStore';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -46,13 +44,6 @@ export default function DashboardShell({
           {children}
         </main>
       </div>
-      <Link
-        href="/support"
-        className="fixed bottom-20 md:bottom-6 right-6 z-[75] w-12 h-12 rounded-full bg-[#22c55e] hover:bg-[#16a34a] shadow-lg shadow-[#22c55e]/20 flex items-center justify-center transition-colors"
-        aria-label="Support"
-      >
-        <MessageSquare size={20} className="text-white" />
-      </Link>
     </div>
   );
 }

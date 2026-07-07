@@ -69,7 +69,7 @@ export default function AcademyModulePage() {
       <DashboardShell>
         <div className="page-main max-w-4xl mx-auto text-center py-20">
           <p className="text-text-secondary">Module not found</p>
-          <Link href="/academy" className="text-[#22c55e] hover:underline text-sm mt-2 inline-block">
+          <Link href="/academy" className="text-[#7C3AED] hover:underline text-sm mt-2 inline-block">
             ← Back to Academy
           </Link>
         </div>
@@ -103,7 +103,7 @@ export default function AcademyModulePage() {
       <div className="page-main max-w-6xl mx-auto w-full pb-8">
         <Link
           href={`/academy/${phaseSlug}`}
-          className="inline-flex items-center gap-1.5 text-sm text-text-secondary hover:text-[#22c55e] transition-colors mb-6 px-4 py-2 rounded-lg border border-border-glass hover:border-[#22c55e]/30"
+          className="inline-flex items-center gap-1.5 text-sm text-text-secondary hover:text-[#7C3AED] transition-colors mb-6 px-4 py-2 rounded-lg border border-border-glass hover:border-[#7C3AED]/30"
         >
           <ArrowLeft size={14} />
           BACK TO {phase.title}
@@ -117,7 +117,7 @@ export default function AcademyModulePage() {
               className={clsx(
                 'w-8 h-8 rounded-full border flex items-center justify-center text-xs font-bold transition-colors',
                 m.id === moduleId
-                  ? 'border-[#22c55e] bg-[#22c55e]/10 text-[#22c55e]'
+                  ? 'border-[#7C3AED] bg-[#7C3AED]/10 text-[#7C3AED]'
                   : 'border-border-glass text-text-tertiary hover:border-text-tertiary',
               )}
             >
@@ -128,13 +128,13 @@ export default function AcademyModulePage() {
 
         <div className="mb-6">
           <div className="flex items-center gap-3 mb-2">
-            <span className="text-xs px-2.5 py-1 rounded bg-[#22c55e]/10 text-[#22c55e] font-bold border border-[#22c55e]/20">
+            <span className="text-xs px-2.5 py-1 rounded bg-[#7C3AED]/10 text-[#7C3AED] font-bold border border-[#7C3AED]/20">
               MODULE {module.id}
             </span>
             <span className="text-xs text-text-tertiary">{module.minutes} min read</span>
           </div>
           <h1 className="text-3xl font-bold text-text-primary mb-2">{module.title}</h1>
-          <div className="w-12 h-0.5 bg-[#22c55e]" />
+          <div className="w-12 h-0.5 bg-[#7C3AED]" />
         </div>
 
         {content && (
@@ -146,7 +146,7 @@ export default function AcademyModulePage() {
               <button
                 type="button"
                 onClick={toggleAll}
-                className="text-xs text-[#22c55e] hover:underline font-medium uppercase tracking-wider"
+                className="text-xs text-[#7C3AED] hover:underline font-medium uppercase tracking-wider"
               >
                 {allExpanded ? 'COLLAPSE ALL' : 'EXPAND ALL'}
               </button>
@@ -163,14 +163,14 @@ export default function AcademyModulePage() {
                       className="w-full flex items-center gap-3 px-5 py-4 text-left hover:bg-bg-hover transition-colors"
                     >
                       <span
-                        className="w-8 h-8 rounded-full border-2 border-[#22c55e]/30 flex items-center justify-center text-xs font-bold shrink-0"
+                        className="w-8 h-8 rounded-full border-2 border-[#7C3AED]/30 flex items-center justify-center text-xs font-bold shrink-0"
                         style={{ color: phase.color }}
                       >
                         {String(topic.id).padStart(2, '0')}
                       </span>
                       <span className="text-text-primary text-sm font-medium flex-1">{topic.title}</span>
                       {isOpen ? (
-                        <ChevronDown size={16} className="text-[#22c55e] shrink-0" />
+                        <ChevronDown size={16} className="text-[#7C3AED] shrink-0" />
                       ) : (
                         <ChevronRight size={16} className="text-text-tertiary shrink-0" />
                       )}
@@ -180,8 +180,8 @@ export default function AcademyModulePage() {
                       <div className="px-5 pb-5 border-t border-border-glass">
                         <div className="flex items-center justify-between mt-4 mb-3">
                           <div className="flex items-center gap-2">
-                            <div className="w-6 h-0.5 bg-[#22c55e]" />
-                            <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-medium">
+                            <div className="w-6 h-0.5 bg-[#7C3AED]" />
+                            <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-medium">
                               LESSON CONTENT
                             </span>
                           </div>
@@ -192,10 +192,10 @@ export default function AcademyModulePage() {
                           {topic.blocks.map((block: TopicBlock, bi: number) => {
                             if (block.type === 'definition') {
                               return (
-                                <div key={bi} className="border-l-2 border-[#22c55e] bg-[#22c55e]/5 rounded-r-lg p-4">
+                                <div key={bi} className="border-l-2 border-[#7C3AED] bg-[#7C3AED]/5 rounded-r-lg p-4">
                                   <div className="flex items-center gap-1.5 mb-2">
-                                    <BookOpen size={12} className="text-[#22c55e]" />
-                                    <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-bold">DEFINITION</span>
+                                    <BookOpen size={12} className="text-[#7C3AED]" />
+                                    <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-bold">DEFINITION</span>
                                   </div>
                                   <p className="text-sm text-text-secondary leading-relaxed">{block.content}</p>
                                 </div>
@@ -203,10 +203,10 @@ export default function AcademyModulePage() {
                             }
                             if (block.type === 'keyConcept') {
                               return (
-                                <div key={bi} className="border-l-2 border-[#22c55e] bg-[#22c55e]/5 rounded-r-lg p-4">
+                                <div key={bi} className="border-l-2 border-[#7C3AED] bg-[#7C3AED]/5 rounded-r-lg p-4">
                                   <div className="flex items-center gap-1.5 mb-2">
-                                    <KeyRound size={12} className="text-[#22c55e]" />
-                                    <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-bold">KEY CONCEPT</span>
+                                    <KeyRound size={12} className="text-[#7C3AED]" />
+                                    <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-bold">KEY CONCEPT</span>
                                   </div>
                                   <p className="text-sm text-text-secondary leading-relaxed">{block.content}</p>
                                 </div>
@@ -216,8 +216,8 @@ export default function AcademyModulePage() {
                               return (
                                 <div key={bi} className="bg-bg-secondary border border-border-glass rounded-xl p-4">
                                   <div className="flex items-center gap-1.5 mb-2">
-                                    <Lightbulb size={12} className="text-[#22c55e]" />
-                                    <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-bold">PRACTICE TIP</span>
+                                    <Lightbulb size={12} className="text-[#7C3AED]" />
+                                    <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-bold">PRACTICE TIP</span>
                                   </div>
                                   <p className="text-sm text-text-secondary leading-relaxed">{block.content}</p>
                                 </div>
@@ -228,8 +228,8 @@ export default function AcademyModulePage() {
                               return (
                                 <div key={bi}>
                                   <div className="flex items-center gap-2 mb-3">
-                                    <div className="w-6 h-0.5 bg-[#22c55e]" />
-                                    <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-bold">{block.content}</span>
+                                    <div className="w-6 h-0.5 bg-[#7C3AED]" />
+                                    <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-bold">{block.content}</span>
                                   </div>
                                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                                     <div className="bg-bg-secondary border border-border-glass rounded-xl p-4">
@@ -260,14 +260,14 @@ export default function AcademyModulePage() {
                               return (
                                 <div key={bi}>
                                   <div className="flex items-center gap-2 mb-3">
-                                    <div className="w-6 h-0.5 bg-[#22c55e]" />
-                                    <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-bold">{block.content}</span>
+                                    <div className="w-6 h-0.5 bg-[#7C3AED]" />
+                                    <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-bold">{block.content}</span>
                                   </div>
                                   <div className="space-y-0">
                                     {block.timelineData.map((item, ti) => (
                                       <div key={ti} className="flex gap-4">
                                         <div className="flex flex-col items-center">
-                                          <div className="w-8 h-8 rounded-full bg-[#22c55e]/10 border border-[#22c55e]/30 flex items-center justify-center text-sm shrink-0">
+                                          <div className="w-8 h-8 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/30 flex items-center justify-center text-sm shrink-0">
                                             {item.icon}
                                           </div>
                                           {ti < block.timelineData!.length - 1 && (
@@ -276,7 +276,7 @@ export default function AcademyModulePage() {
                                         </div>
                                         <div className="pb-4 min-w-0">
                                           <div className="flex items-center gap-2 mb-0.5">
-                                            <span className="text-[10px] font-bold text-[#22c55e] uppercase tracking-wider">{item.year}</span>
+                                            <span className="text-[10px] font-bold text-[#7C3AED] uppercase tracking-wider">{item.year}</span>
                                             <span className="text-sm font-semibold text-text-primary">{item.label}</span>
                                           </div>
                                           <p className="text-xs text-text-tertiary">{item.desc}</p>
@@ -291,8 +291,8 @@ export default function AcademyModulePage() {
                               return (
                                 <div key={bi}>
                                   <div className="flex items-center gap-2 mb-3">
-                                    <div className="w-6 h-0.5 bg-[#22c55e]" />
-                                    <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-bold">{block.content}</span>
+                                    <div className="w-6 h-0.5 bg-[#7C3AED]" />
+                                    <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-bold">{block.content}</span>
                                   </div>
                                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                                     {block.sessionsData.map((s, si) => (
@@ -310,18 +310,18 @@ export default function AcademyModulePage() {
                               return (
                                 <div key={bi}>
                                   <div className="flex items-center gap-2 mb-3">
-                                    <div className="w-6 h-0.5 bg-[#22c55e]" />
-                                    <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-bold">{block.content}</span>
+                                    <div className="w-6 h-0.5 bg-[#7C3AED]" />
+                                    <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-bold">{block.content}</span>
                                   </div>
                                   <div className="space-y-0">
                                     {block.hierarchyData.map((h, hi) => (
                                       <div key={hi} className="flex gap-3">
                                         <div className="flex flex-col items-center">
-                                          <div className="w-8 h-8 rounded-full bg-[#22c55e]/10 border border-[#22c55e]/20 flex items-center justify-center text-sm shrink-0">
+                                          <div className="w-8 h-8 rounded-full bg-[#7C3AED]/10 border border-[#7C3AED]/20 flex items-center justify-center text-sm shrink-0">
                                             {h.icon}
                                           </div>
                                           {hi < block.hierarchyData!.length - 1 && (
-                                            <div className="w-px flex-1 border-l border-dashed border-[#22c55e]/20 my-1" />
+                                            <div className="w-px flex-1 border-l border-dashed border-[#7C3AED]/20 my-1" />
                                           )}
                                         </div>
                                         <div className="pb-3">
@@ -338,8 +338,8 @@ export default function AcademyModulePage() {
                               return (
                                 <div key={bi}>
                                   <div className="flex items-center gap-2 mb-3">
-                                    <div className="w-6 h-0.5 bg-[#22c55e]" />
-                                    <span className="text-[10px] uppercase tracking-widest text-[#22c55e] font-bold">{block.content}</span>
+                                    <div className="w-6 h-0.5 bg-[#7C3AED]" />
+                                    <span className="text-[10px] uppercase tracking-widest text-[#7C3AED] font-bold">{block.content}</span>
                                   </div>
                                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                                     {block.statsData.map((s, si) => (
@@ -368,12 +368,12 @@ export default function AcademyModulePage() {
               })}
             </div>
 
-            <div className="border-l-2 border-[#22c55e] bg-bg-secondary rounded-r-xl p-5 mb-6">
-              <h3 className="text-[11px] uppercase tracking-widest text-[#22c55e] font-bold mb-3">KEY TAKEAWAYS</h3>
+            <div className="border-l-2 border-[#7C3AED] bg-bg-secondary rounded-r-xl p-5 mb-6">
+              <h3 className="text-[11px] uppercase tracking-widest text-[#7C3AED] font-bold mb-3">KEY TAKEAWAYS</h3>
               <div className="space-y-2">
                 {content.keyTakeaways.map((t, i) => (
                   <div key={i} className="flex items-start gap-2">
-                    <CheckCircle size={14} className="text-[#22c55e] mt-0.5 shrink-0" />
+                    <CheckCircle size={14} className="text-[#7C3AED] mt-0.5 shrink-0" />
                     <p className="text-sm text-text-secondary">{t}</p>
                   </div>
                 ))}
@@ -392,8 +392,8 @@ export default function AcademyModulePage() {
                 className={clsx(
                   'px-6 py-2.5 font-semibold rounded-lg transition-colors text-sm flex items-center gap-1.5 w-fit',
                   isCompleted
-                    ? 'bg-green-600/20 text-green-400 border border-green-600/40 cursor-default'
-                    : 'bg-[#22c55e] hover:bg-[#16a34a] text-white'
+                    ? 'bg-violet-600/20 text-violet-400 border border-violet-600/40 cursor-default'
+                    : 'bg-[#7C3AED] hover:bg-[#6D28D9] text-white'
                 )}
               >
                 {isCompleted ? <><CheckCircle size={14} /> COMPLETED</> : <>MARK AS COMPLETE <ArrowRight size={14} /></>}
@@ -435,7 +435,7 @@ export default function AcademyModulePage() {
           ) : (
             <Link
               href={`/academy/${phaseSlug}/quiz`}
-              className="flex items-center gap-1.5 px-4 py-2 rounded-lg border border-[#22c55e] text-sm text-[#22c55e] hover:bg-[#22c55e]/10 transition-colors"
+              className="flex items-center gap-1.5 px-4 py-2 rounded-lg border border-[#7C3AED] text-sm text-[#7C3AED] hover:bg-[#7C3AED]/10 transition-colors"
             >
               TAKE QUIZ
               <ArrowRight size={14} />

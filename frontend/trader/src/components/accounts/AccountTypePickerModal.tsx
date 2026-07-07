@@ -108,7 +108,7 @@ export default function AccountTypePickerModal({ open, onClose, onCreated }: Pro
 
         {loading ? (
           <div className="flex flex-col items-center gap-3 py-12">
-            <div className="w-8 h-8 border-2 border-[#22c55e] border-t-transparent rounded-full animate-spin" />
+            <div className="w-8 h-8 border-2 border-[#7C3AED] border-t-transparent rounded-full animate-spin" />
             <span className="text-sm text-text-secondary">Loading account types…</span>
           </div>
         ) : groups.length === 0 ? (
@@ -130,8 +130,8 @@ export default function AccountTypePickerModal({ open, onClose, onCreated }: Pro
                     className={clsx(
                       'w-full text-left rounded-xl border-2 p-4 sm:p-5 transition-all',
                       isSel
-                        ? 'border-[#22c55e] bg-[#22c55e]/[0.06] shadow-[0_0_0_3px_rgba(34,197,94,0.15)]'
-                        : 'border-border-primary bg-bg-secondary hover:border-[#22c55e]/40 hover:bg-bg-hover',
+                        ? 'border-[#7C3AED] bg-[#7C3AED]/[0.06] shadow-[0_0_0_3px_rgba(124,58,237,0.15)]'
+                        : 'border-border-primary bg-bg-secondary hover:border-[#7C3AED]/40 hover:bg-bg-hover',
                     )}
                   >
                     <div className="flex items-start justify-between gap-4">
@@ -139,7 +139,7 @@ export default function AccountTypePickerModal({ open, onClose, onCreated }: Pro
                         <div className="flex flex-wrap items-center gap-2">
                           <span className="text-base font-bold text-text-primary">{g.name}</span>
                           {g.swap_free ? (
-                            <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-[#22c55e]/15 text-[#22c55e] border border-[#22c55e]/25">
+                            <span className="text-[10px] font-bold uppercase px-2 py-0.5 rounded-full bg-[#7C3AED]/15 text-[#7C3AED] border border-[#7C3AED]/25">
                               Swap-free
                             </span>
                           ) : null}
@@ -178,7 +178,7 @@ export default function AccountTypePickerModal({ open, onClose, onCreated }: Pro
                         className={clsx(
                           'shrink-0 mt-1 w-6 h-6 rounded-full border-2 flex items-center justify-center transition-all',
                           isSel
-                            ? 'border-[#22c55e] bg-[#22c55e]'
+                            ? 'border-[#7C3AED] bg-[#7C3AED]'
                             : 'border-border-secondary bg-bg-card',
                         )}
                       >
@@ -204,7 +204,7 @@ export default function AccountTypePickerModal({ open, onClose, onCreated }: Pro
             type="button"
             disabled={loading || creating || groups.length === 0 || !selectedId}
             onClick={() => void handleContinue()}
-            className="px-5 py-2.5 rounded-lg bg-[#22c55e] text-white text-sm font-bold hover:bg-[#16a34a] disabled:opacity-40 disabled:pointer-events-none transition-colors shadow-[0_2px_8px_rgba(34,197,94,0.25)]"
+            className="px-5 py-2.5 rounded-lg bg-[#7C3AED] text-white text-sm font-bold hover:bg-[#6D28D9] disabled:opacity-40 disabled:pointer-events-none transition-colors shadow-[0_2px_8px_rgba(124,58,237,0.25)]"
           >
             {creating ? 'Creating…' : 'Open Account'}
           </button>

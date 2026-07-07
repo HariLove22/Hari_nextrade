@@ -32,8 +32,8 @@ export default function DemoLockGate({ feature, description, children }: Props) 
           boxShadow: '0 8px 32px rgba(0,0,0,0.12)',
         }}
       >
-        <div className="mx-auto w-14 h-14 rounded-full bg-[#22c55e]/15 border border-[#22c55e]/30 flex items-center justify-center mb-4">
-          <Lock className="w-6 h-6 text-[#22c55e]" strokeWidth={2.2} />
+        <div className="mx-auto w-14 h-14 rounded-full bg-[#7C3AED]/15 border border-[#7C3AED]/30 flex items-center justify-center mb-4">
+          <Lock className="w-6 h-6 text-[#7C3AED]" strokeWidth={2.2} />
         </div>
         <h2 className="text-lg sm:text-xl font-bold text-text-primary">
           {feature} is disabled in your demo account
@@ -45,7 +45,7 @@ export default function DemoLockGate({ feature, description, children }: Props) 
         <div className="mt-5 flex flex-col sm:flex-row gap-2 justify-center">
           <Link
             href="/auth/register"
-            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#22c55e] text-white text-sm font-bold hover:bg-[#16a34a] transition-colors shadow-[0_2px_8px_rgba(34,197,94,0.25)]"
+            className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-[#7C3AED] text-white text-sm font-bold hover:bg-[#6D28D9] transition-colors shadow-[0_2px_8px_rgba(124,58,237,0.25)]"
           >
             <UserPlus className="w-4 h-4" />
             Create real account

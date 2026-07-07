@@ -7,7 +7,7 @@ export const phases = [
     duration: '4-6 Weeks',
     level: 'BEGINNER',
     totalMinutes: 170,
-    color: '#22c55e',
+    color: '#7C3AED',
     description: 'Build an unshakeable foundation. No shortcuts. No skipping. Every professional trader started here.',
     modules: [
       { id: '1.1', title: 'What Is the Forex Market?', topics: 6, minutes: 20, level: 'BEGINNER' },
@@ -134,7 +134,7 @@ export const phases = [
     duration: '6-8 Weeks',
     level: 'INTERMEDIATE',
     totalMinutes: 185,
-    color: '#2dd4bf',
+    color: '#a855f7',
     description: 'Understand the forces that move markets. From central bank decisions to economic data, learn to trade the fundamental picture.',
     modules: [
       { id: '4.1', title: 'Introduction to Fundamental Analysis', topics: 6, minutes: 20, level: 'INTERMEDIATE' },

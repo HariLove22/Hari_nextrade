@@ -77,7 +77,7 @@ export default function ShareTradeCard({
       : `${(ticks ?? derivedTicks).toFixed(1)} ticks`;
 
   const displaySign = positive ? '+' : '-';
-  const displayColor = positive ? '#10b981' : '#ef4444';
+  const displayColor = positive ? '#8b5cf6' : '#ef4444';
 
   return (
     <div
@@ -126,7 +126,7 @@ export default function ShareTradeCard({
           {/* Pills: side, lots, symbol, leverage */}
           <div className="flex items-center justify-center gap-2 flex-wrap">
             <span
-              className={`px-3 py-1 rounded-md text-xs font-bold uppercase ${isBuy ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/40' : 'bg-red-500/20 text-red-400 border border-red-500/40'
+              className={`px-3 py-1 rounded-md text-xs font-bold uppercase ${isBuy ? 'bg-violet-500/20 text-violet-400 border border-violet-500/40' : 'bg-red-500/20 text-red-400 border border-red-500/40'
                 }`}
             >
               {side}

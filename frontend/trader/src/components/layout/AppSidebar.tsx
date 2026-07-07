@@ -106,8 +106,8 @@ export default function AppSidebar() {
                   className={cn(
                     'shrink-0 transition-[filter,color] sidebar-icon-glow text-[#a855f7]',
                     isActive
-                      ? 'drop-shadow-[0_0_8px_rgba(34,197,94,0.55)]'
-                      : 'drop-shadow-[0_0_6px_rgba(34,197,94,0.35)]',
+                      ? 'drop-shadow-[0_0_8px_rgba(124,58,237,0.55)]'
+                      : 'drop-shadow-[0_0_6px_rgba(124,58,237,0.35)]',
                   )}
                 />
                 <span className="truncate">{item.label}</span>

@@ -40,7 +40,7 @@ export function ForexPricing() {
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
           <div className="flex flex-col items-start gap-5">
             <span className="liquid-glass rounded-full px-4 py-1.5 text-xs text-foreground/80 inline-flex items-center gap-2">
-              <span className="size-2 rounded-full bg-emerald-500 animate-pulse" aria-hidden />
+              <span className="size-2 rounded-full bg-violet-500 animate-pulse" aria-hidden />
               Live Forex Pricing
             </span>
             <BlurText
@@ -56,7 +56,7 @@ export function ForexPricing() {
             rel="noopener noreferrer"
             className="liquid-glass rounded-full px-5 py-2.5 inline-flex items-center gap-2 text-sm text-foreground/85 hover:text-foreground transition-colors"
           >
-            <MessageSquare className="size-4 text-emerald-400" />
+            <MessageSquare className="size-4 text-violet-400" />
             Live Chat With Expert
           </a>
         </div>
@@ -99,7 +99,7 @@ export function ForexPricing() {
                     </td>
                     <td
                       className={`px-5 py-4 font-body text-sm tabular-nums ${
-                        p.up ? "text-emerald-500" : "text-red-500"
+                        p.up ? "text-violet-500" : "text-red-500"
                       }`}
                     >
                       {p.change}

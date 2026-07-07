@@ -4,7 +4,7 @@ import { BookOpen, BarChart3, DollarSign, Info, PieChart, TrendingUp, Wallet } f
 import { clsx } from 'clsx';
 import type { TradingJournalBlock } from '@/lib/trading-dashboard';
 
-const NEON = '#22c55e';
+const NEON = '#7C3AED';
 const CARD = 'var(--bg-card)';
 const BORDER = 'var(--border-primary)';
 
@@ -55,7 +55,7 @@ function RingGauge({
             strokeWidth={6}
             strokeLinecap="round"
             strokeDasharray={`${dash} ${c}`}
-            className="drop-shadow-[0_0_6px_rgba(34,197,94,0.45)]"
+            className="drop-shadow-[0_0_6px_rgba(124,58,237,0.45)]"
           />
         </svg>
         <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
@@ -77,8 +77,8 @@ export default function TradingJournalSection({
   return (
     <section className="text-text-primary">
       <div className="flex items-center gap-2 mb-4">
-        <div className="w-10 h-10 rounded-xl bg-[#22c55e]/12 border border-[#22c55e]/25 flex items-center justify-center">
-          <BookOpen className="w-5 h-5 text-[#22c55e]" />
+        <div className="w-10 h-10 rounded-xl bg-[#7C3AED]/12 border border-[#7C3AED]/25 flex items-center justify-center">
+          <BookOpen className="w-5 h-5 text-[#7C3AED]" />
         </div>
         <h2 className="text-lg md:text-xl font-bold tracking-tight">{title}</h2>
       </div>
@@ -88,13 +88,13 @@ export default function TradingJournalSection({
           <div className="flex items-start justify-between gap-2">
             <div>
               <p className="text-[10px] font-bold text-text-tertiary uppercase tracking-wider flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#22c55e]" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED]" />
                 Balance
               </p>
               <p className="text-2xl md:text-3xl font-bold mt-1 tabular-nums">{fmtUsd(j.balance)}</p>
             </div>
             <div className="w-10 h-10 rounded-full bg-bg-secondary border border-border-primary flex items-center justify-center">
-              <Wallet className="w-5 h-5 text-[#22c55e]" />
+              <Wallet className="w-5 h-5 text-[#7C3AED]" />
             </div>
           </div>
         </div>
@@ -102,13 +102,13 @@ export default function TradingJournalSection({
           <div className="flex items-start justify-between gap-2">
             <div>
               <p className="text-[10px] font-bold text-text-tertiary uppercase tracking-wider flex items-center gap-1.5">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#22c55e]" />
+                <span className="w-1.5 h-1.5 rounded-full bg-[#7C3AED]" />
                 Equity
               </p>
               <p className="text-2xl md:text-3xl font-bold mt-1 tabular-nums">{fmtUsd(j.equity)}</p>
             </div>
             <div className="w-10 h-10 rounded-full bg-bg-secondary border border-border-primary flex items-center justify-center">
-              <DollarSign className="w-5 h-5 text-[#22c55e]" />
+              <DollarSign className="w-5 h-5 text-[#7C3AED]" />
             </div>
           </div>
         </div>
@@ -120,14 +120,14 @@ export default function TradingJournalSection({
             label: 'Net P&L',
             icon: DollarSign,
             value: fmtCompactSigned(j.netPl),
-            valueClass: j.netPl >= 0 ? 'text-[#22c55e]' : 'text-red-400',
+            valueClass: j.netPl >= 0 ? 'text-[#7C3AED]' : 'text-red-400',
             sub: `${j.netPlTradeCount} trades`,
           },
           {
             label: 'Profit factor',
             icon: TrendingUp,
             value: String(j.profitFactor),
-            valueClass: 'text-[#22c55e]',
+            valueClass: 'text-[#7C3AED]',
             sub: j.profitFactorNote,
           },
           {
@@ -174,7 +174,7 @@ export default function TradingJournalSection({
         </div>
         <div className="rounded-xl p-4 border" style={{ backgroundColor: CARD, borderColor: BORDER }}>
           <div className="flex items-center gap-2 text-sm font-semibold text-text-primary mb-3">
-            <PieChart className="w-4 h-4 text-[#22c55e]" />
+            <PieChart className="w-4 h-4 text-[#7C3AED]" />
             Account stats
           </div>
           <ul className="space-y-2.5 text-sm">

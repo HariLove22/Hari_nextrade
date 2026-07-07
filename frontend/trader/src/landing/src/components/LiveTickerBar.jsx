@@ -27,7 +27,7 @@ export function LiveTickerBar() {
             <span
               className={`inline-flex items-center gap-0.5 rounded-md px-1.5 py-0.5 text-[11px] font-semibold tabular-nums ${
                 item.up
-                  ? "text-emerald-400 bg-emerald-500/10"
+                  ? "text-violet-400 bg-violet-500/10"
                   : "text-red-400 bg-red-500/10"
               }`}
             >
