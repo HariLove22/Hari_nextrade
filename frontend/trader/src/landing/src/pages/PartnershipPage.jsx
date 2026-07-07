@@ -12,7 +12,7 @@ export default function PartnershipPage() {
     <>
       <PageHeader
         badge="Partnership"
-        headline="Grow With Proline Markets."
+        headline="Grow With NexTrade."
         sub="Three ways to partner with us — from referral programs to a fully white-labeled brokerage."
       />
 

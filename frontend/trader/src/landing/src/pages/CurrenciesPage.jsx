@@ -9,7 +9,7 @@ export default function CurrenciesPage() {
       <PageHeader
         badge="Currencies"
         headline="Trade the World's Currencies."
-        sub="Major, minor and exotic currency pairs. Tight spreads, deep liquidity and 24/5 market access on every Proline Markets account."
+        sub="Major, minor and exotic currency pairs. Tight spreads, deep liquidity and 24/5 market access on every NexTrade account."
       />
 
       <MarketCategorySection

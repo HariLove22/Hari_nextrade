@@ -12,8 +12,8 @@ export default function CompanyPage() {
     <>
       <PageHeader
         badge="About"
-        headline="About Proline Markets."
-        sub="Established in 2019, Proline Markets is your gateway to the world of trading. We light the way for traders by offering direct access to FX and global financial markets."
+        headline="About NexTrade."
+        sub="Established in 2019, NexTrade is your gateway to the world of trading. We light the way for traders by offering direct access to FX and global financial markets."
       />
 
       <section className="py-20 md:py-28">
@@ -49,7 +49,7 @@ export default function CompanyPage() {
           <SectionHeader
             badge="Regulation"
             headline="Operating Standards."
-            sub="Proline Markets operates across multiple jurisdictions. Refer to the Risk Disclosure and Client Agreement for full details."
+            sub="NexTrade operates across multiple jurisdictions. Refer to the Risk Disclosure and Client Agreement for full details."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
@@ -91,7 +91,7 @@ export default function CompanyPage() {
         <PageContainer>
           <SectionHeader
             badge="Leadership"
-            headline="The Proline Markets Team."
+            headline="The NexTrade Team."
             sub="A team of trading, dealing, support and compliance professionals."
           />
 
@@ -130,7 +130,7 @@ export default function CompanyPage() {
           <SectionHeader
             badge="Partnerships"
             headline="Grow With Us."
-            sub="Three ways to partner with Proline Markets — from referral programs to a fully white-labeled brokerage."
+            sub="Three ways to partner with NexTrade — from referral programs to a fully white-labeled brokerage."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">

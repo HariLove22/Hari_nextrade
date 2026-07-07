@@ -92,7 +92,7 @@ export function MarketCategorySection({
 
             <div className="flex flex-col gap-5 items-start">
               <span className="liquid-glass rounded-full px-4 py-1.5 text-xs text-foreground/80">
-                Why trade {badge.toLowerCase()} with Proline Markets
+                Why trade {badge.toLowerCase()} with NexTrade
               </span>
               <h3 className="font-display uppercase text-3xl md:text-4xl tracking-tight max-w-[18ch]">
                 Trade with confidence.

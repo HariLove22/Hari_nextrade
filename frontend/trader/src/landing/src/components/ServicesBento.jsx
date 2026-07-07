@@ -66,7 +66,7 @@ export function ServicesBento() {
             className="font-display uppercase text-4xl md:text-6xl lg:text-7xl leading-[0.9] tracking-tight max-w-[18ch]"
           />
           <p className="font-body text-foreground/60 max-w-xl text-base md:text-lg">
-            Currencies, Indices, CFDs, Commodities and Crypto — all from a single Proline Markets account.
+            Currencies, Indices, CFDs, Commodities and Crypto — all from a single NexTrade account.
           </p>
         </div>
 

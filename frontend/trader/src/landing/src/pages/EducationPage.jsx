@@ -22,7 +22,7 @@ export default function EducationPage() {
       <PageHeader
         badge="Education"
         headline="Learn Markets. Trade Smarter."
-        sub="Self-paced courses, live webinars and a library of recorded sessions. Free for every Proline Markets client — beginner to algorithmic."
+        sub="Self-paced courses, live webinars and a library of recorded sessions. Free for every NexTrade client — beginner to algorithmic."
       />
 
       <section className="py-20 md:py-28">

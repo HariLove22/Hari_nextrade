@@ -22,7 +22,7 @@ import AccountsPage         from "@/pages/AccountsPage";
 import AccountDetailPage    from "@/pages/AccountDetailPage";
 import ProStandardStpPage   from "@/pages/ProStandardStpPage";
 import EcnCommissionFreePage from "@/pages/EcnCommissionFreePage";
-import ProlinePremiumPage   from "@/pages/ProlinePremiumPage";
+import NexTradePremiumPage   from "@/pages/NexTradePremiumPage";
 import TryDemoPage          from "@/pages/TryDemoPage";
 import CrestPage             from "@/pages/CrestPage";
 import EducationPage    from "@/pages/EducationPage";
@@ -91,7 +91,7 @@ export default function App() {
           <Route path="/accounts"                          element={<AccountsPage />} />
           <Route path="/accounts/pro-standard-stp"         element={<ProStandardStpPage />} />
           <Route path="/accounts/ecn-commission-free"      element={<EcnCommissionFreePage />} />
-          <Route path="/accounts/proline-premium"          element={<ProlinePremiumPage />} />
+          <Route path="/accounts/nextrade-premium"          element={<NexTradePremiumPage />} />
           <Route path="/accounts/demo"                     element={<TryDemoPage />} />
           <Route path="/accounts/crest"                    element={<CrestPage />} />
           <Route path="/accounts/:slug"                    element={<AccountDetailPage />} />

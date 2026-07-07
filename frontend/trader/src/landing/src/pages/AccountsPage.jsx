@@ -11,8 +11,8 @@ export default function AccountsPage() {
     <>
       <PageHeader
         badge="Accounts"
-        headline="Proline Markets Accounts."
-        sub="Choose between Pro Standard STP, ECN Commission Free Ac, Proline Premium Ac and a free Demo. Same execution, same liquidity, four ways to trade."
+        headline="NexTrade Accounts."
+        sub="Choose between Pro Standard STP, ECN Commission Free Ac, NexTrade Premium Ac and a free Demo. Same execution, same liquidity, four ways to trade."
       />
 
       <section className="py-20 md:py-28">

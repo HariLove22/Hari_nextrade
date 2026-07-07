@@ -78,7 +78,7 @@ export function Stats() {
             By the Numbers
           </span>
           <BlurText
-            text="Proline Markets at a Glance."
+            text="NexTrade at a Glance."
             as="h2"
             className="font-display uppercase text-4xl md:text-6xl leading-[0.9] tracking-tight max-w-[18ch]"
           />

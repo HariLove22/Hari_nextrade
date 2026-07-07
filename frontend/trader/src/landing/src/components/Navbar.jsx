@@ -4,7 +4,7 @@ import { motion, useScroll, useMotionValueEvent, AnimatePresence } from "motion/
 import { ArrowUpRight, Menu, X, Download } from "lucide-react";
 
 // Android APK served as a static file from the trader frontend's public/ dir.
-const APK_DOWNLOAD_HREF = "/proline_apk.apk";
+const APK_DOWNLOAD_HREF = "/nextrade_apk.apk";
 import { Button } from "@/components/ui/button";
 import { NAV_ITEMS, HEADER_BUTTONS, BRAND } from "@/lib/forexData";
 

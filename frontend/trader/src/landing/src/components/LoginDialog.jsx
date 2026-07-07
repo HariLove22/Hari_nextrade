@@ -32,7 +32,7 @@ export function LoginDialog({ open, onClose, contextLabel }) {
     e.preventDefault();
     if (!email || !password) return;
     setSubmitting(true);
-    // Hand off to the real Client Portal — Proline does the actual auth there.
+    // Hand off to the real Client Portal — NexTrade does the actual auth there.
     setTimeout(() => {
       window.location.href = EXTERNAL.login;
     }, 400);
@@ -86,7 +86,7 @@ export function LoginDialog({ open, onClose, contextLabel }) {
                 Sign in to trade
               </h2>
               <p className="font-body text-sm text-foreground/65 leading-relaxed mt-1">
-                Sign in to your Proline Markets account to place a trade. Don't have one yet? Open an account in minutes.
+                Sign in to your NexTrade account to place a trade. Don't have one yet? Open an account in minutes.
               </p>
             </div>
 

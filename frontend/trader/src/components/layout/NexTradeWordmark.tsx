@@ -13,7 +13,7 @@ type Props = {
 /**
  * Text wordmark for dashboard chrome (replaces raster logo).
  */
-export function ProlineMarketsWordmark({
+export function NexTradeWordmark({
   href = '/dashboard',
   className,
   textClassName,

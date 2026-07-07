@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { Sun, Moon } from "lucide-react";
 
-const STORAGE_KEY = "proline-theme";
+const STORAGE_KEY = "nextrade-theme";
 
 function getInitialTheme() {
   if (typeof window === "undefined") return "dark";

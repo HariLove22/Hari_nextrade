@@ -97,7 +97,7 @@ export default function MarketsPage() {
       <PageHeader
         badge="Markets"
         headline="Trade Across Every Market."
-        sub="Access Currencies, Indices, CFDs, Commodities and Crypto from a single Proline Markets account — plus Stocks and ETFs."
+        sub="Access Currencies, Indices, CFDs, Commodities and Crypto from a single NexTrade account — plus Stocks and ETFs."
       />
 
       <section className="py-20 md:py-28">

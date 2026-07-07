@@ -1,10 +1,10 @@
 import { AccountPageLayout } from "@/components/AccountPageLayout";
 
-export default function ProlinePremiumPage() {
+export default function NexTradePremiumPage() {
   return (
     <AccountPageLayout
-      slug="proline-premium"
-      badge="Proline Premium Ac"
+      slug="nextrade-premium"
+      badge="NexTrade Premium Ac"
       pitchHeadline="Experience an elite trading environment."
       pitchSub="Premium pricing, a personal manager, and priority support — tuned for serious capital and high-volume strategies."
       perks={[

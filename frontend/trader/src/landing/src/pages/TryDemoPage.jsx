@@ -16,7 +16,7 @@ export default function TryDemoPage() {
         "Beginners learning how the platforms and order types work",
         "Strategy testing and Expert Advisor backtesting",
         "Existing live traders trialling a new approach risk-free",
-        "Anyone who wants to evaluate Proline Markets before depositing",
+        "Anyone who wants to evaluate NexTrade before depositing",
       ]}
       imageLabel="Demo"
     />

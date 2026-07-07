@@ -73,7 +73,7 @@ function AccountCard({ acc, i }) {
 }
 
 export function AccountTypes() {
-  // Show only the 3 live account types on the homepage (matches Proline spec)
+  // Show only the 3 live account types on the homepage (matches NexTrade spec)
   const cards = ACCOUNT_TYPES.filter((a) => a.slug !== "demo");
   return (
     <section id="account-types" className="relative py-28 md:py-40 border-t border-border">

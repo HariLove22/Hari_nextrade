@@ -27,7 +27,7 @@ const PAGES = {
   sitemap: {
     badge: "Site",
     headline: "Sitemap.",
-    sub: "Every page on Proline Markets, in one place.",
+    sub: "Every page on NexTrade, in one place.",
   },
 };
 
@@ -47,7 +47,7 @@ export default function LegalPage() {
           <div className="liquid-glass rounded-2xl p-8 md:p-12 max-w-3xl">
             <p className="font-body text-foreground/70 leading-relaxed mb-4">
               This document sets out the legal terms and disclosures applicable
-              to your use of services provided by Proline Markets ("we", "us", "our").
+              to your use of services provided by NexTrade ("we", "us", "our").
             </p>
             <p className="font-body text-foreground/70 leading-relaxed mb-4">
               By opening an account or otherwise using our services, you confirm

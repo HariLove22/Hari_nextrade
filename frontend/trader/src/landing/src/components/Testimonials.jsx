@@ -52,7 +52,7 @@ export function Testimonials() {
             className="font-display uppercase text-4xl md:text-6xl leading-[0.9] tracking-tight max-w-[20ch]"
           />
           <p className="font-body text-foreground/60 max-w-xl">
-            Real reviews from real Proline Markets clients across the globe.
+            Real reviews from real NexTrade clients across the globe.
           </p>
         </div>
       </div>

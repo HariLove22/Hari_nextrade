@@ -3,7 +3,7 @@
 import { useEffect, useState, useRef } from 'react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
-import { ProlineMarketsWordmark } from '@/components/layout/ProlineMarketsWordmark';
+import { NexTradeWordmark } from '@/components/layout/NexTradeWordmark';
 import { ThemeToggle } from '@/components/ui/ThemeToggle';
 import { wsManager, ConnectionStatus } from '@/lib/ws/wsManager';
 import { useAuthStore } from '@/stores/authStore';
@@ -81,7 +81,7 @@ export default function TopBar() {
 
         {/* Brand â€” left anchor */}
         <div className="shrink-0 z-20 min-w-0 max-w-[min(52%,12rem)] sm:max-w-[14rem] md:max-w-none flex items-center h-7 sm:h-9 lg:h-[52px]">
-          <ProlineMarketsWordmark
+          <NexTradeWordmark
             href="/dashboard"
             className="items-center"
             textClassName="text-lg sm:text-xl lg:text-3xl lg:leading-none"

@@ -26,7 +26,7 @@ export const NAV_ITEMS = [
         label: "ECN Commission Free Ac",
         href: "/accounts/ecn-commission-free",
       },
-      { label: "Proline Premium Ac", href: "/accounts/proline-premium" },
+      { label: "NexTrade Premium Ac", href: "/accounts/nextrade-premium" },
       { label: "Try Demo Ac", href: "/accounts/demo" },
       { label: "Crest", href: "/accounts/crest" },
     ],
@@ -48,7 +48,7 @@ export const NAV_ITEMS = [
     label: "About",
     href: "/about",
     children: [
-      { label: "About Proline Markets", href: "/about" },
+      { label: "About NexTrade", href: "/about" },
       { label: "Contact us", href: "/contact" },
     ],
   },
@@ -208,7 +208,7 @@ export const WHY_US = [
   {
     icon: "ShieldCheck",
     title: "Friendly & Expert",
-    body: "Traders around the world trust Proline Markets and have chosen to work or partner with us.",
+    body: "Traders around the world trust NexTrade and have chosen to work or partner with us.",
   },
   {
     icon: "Headphones",
@@ -232,7 +232,7 @@ export const PLATFORM_SECTION = {
   label: "NextGen Platform",
   title: "Use NextGen Get Exclusive Experience with Forex",
   description:
-    "Trade on one of the emerging trading platforms with access to dedicated support and integrated trading tools exclusive to Proline Markets.",
+    "Trade on one of the emerging trading platforms with access to dedicated support and integrated trading tools exclusive to NexTrade.",
   features: [
     "Ultra fast trade execution",
     "Trading from a smartphone or tablet",
@@ -319,7 +319,7 @@ export const AWARDS_SECTION = {
   label: "Awards & Achievements",
   title: "We're Proud of Our Awards",
   description:
-    "Proline Markets team of professionals have been helping traders and investors reach new milestones.",
+    "NexTrade team of professionals have been helping traders and investors reach new milestones.",
 };
 export const AWARDS = [
   { title: "Global Forex", org: "Global Forex Awards", date: "Mar 2023" },
@@ -367,8 +367,8 @@ export const AWARDS = [
 
 // ===== HOME — ABOUT TEASER =====
 export const ABOUT_TEASER = {
-  label: "Proline",
-  title: "Proline Markets team of professionals",
+  label: "NexTrade",
+  title: "NexTrade team of professionals",
   description:
     "We light the way for traders by offering a gateway to the financial world.",
   cta: { label: "Read More", href: "/about" },
@@ -404,16 +404,16 @@ export const MULTI_LANG_SUPPORT = {
 // ===== FAQ =====
 export const FAQ = [
   {
-    q: "What is Proline Markets?",
-    a: "Proline Markets is a global online broker established in 2019 offering Forex, Indices, CFDs, Commodities and Crypto trading on MT5, WebTrader and our iOS/Android apps.",
+    q: "What is NexTrade?",
+    a: "NexTrade is a global online broker established in 2019 offering Forex, Indices, CFDs, Commodities and Crypto trading on MT5, WebTrader and our iOS/Android apps.",
   },
   {
     q: "Which account types are available?",
-    a: "We offer Pro Standard STP, ECN Commission Free Ac and Proline Premium Ac for live trading, plus a free Demo account so you can practice risk-free.",
+    a: "We offer Pro Standard STP, ECN Commission Free Ac and NexTrade Premium Ac for live trading, plus a free Demo account so you can practice risk-free.",
   },
   {
     q: "What is the minimum deposit?",
-    a: "Pro Standard STP starts at $100, ECN Commission Free Ac at $250, and Proline Premium Ac at $5,000. The Demo account is completely free.",
+    a: "Pro Standard STP starts at $100, ECN Commission Free Ac at $250, and NexTrade Premium Ac at $5,000. The Demo account is completely free.",
   },
   {
     q: "Which platforms can I trade on?",
@@ -425,13 +425,13 @@ export const FAQ = [
   },
   {
     q: "Is there a partner program?",
-    a: "Yes — visit the Partnership page to learn how to partner or work with Proline Markets.",
+    a: "Yes — visit the Partnership page to learn how to partner or work with NexTrade.",
   },
 ];
 
 // ===== FOOTER =====
 export const FOOTER_ABOUT =
-  "We're Proline Markets, your gateway to the world of trading. Offering direct access to FX, global financial markets, and a range of assets like Forex, Indices, Commodities, and Metals.";
+  "We're NexTrade, your gateway to the world of trading. Offering direct access to FX, global financial markets, and a range of assets like Forex, Indices, Commodities, and Metals.";
 export const FOOTER_ESTABLISHED = "Since 2019";
 
 export const FOOTER_COLUMNS = [
@@ -452,7 +452,7 @@ export const FOOTER_COLUMNS = [
         label: "ECN Commission Free Ac",
         href: "/accounts/ecn-commission-free",
       },
-      { label: "Proline Premium Ac", href: "/accounts/proline-premium" },
+      { label: "NexTrade Premium Ac", href: "/accounts/nextrade-premium" },
       { label: "Try Demo Ac", href: "/accounts/demo" },
       { label: "Crest", href: "/accounts/crest" },
     ],
@@ -494,9 +494,9 @@ export const FOOTER_LINKS = [
 ];
 
 export const RISK_DISCLAIMER =
-  "Risk Warning – Trading forex and other financial instruments involves a high level of risk and may not be suitable for all investors or traders. Intellectual Property Rights – Any kind of unauthorized publication, duplication, or quotation from the Proline Markets website, without prior consent, will be constituted as a violation of intellectual property rights.";
+  "Risk Warning – Trading forex and other financial instruments involves a high level of risk and may not be suitable for all investors or traders. Intellectual Property Rights – Any kind of unauthorized publication, duplication, or quotation from the NexTrade website, without prior consent, will be constituted as a violation of intellectual property rights.";
 
-export const COPYRIGHT = "© 2024 Proline Market";
+export const COPYRIGHT = "© 2024 NexTrade";
 
 // ===== HOME — CTA =====
 export const CTA = {
@@ -515,7 +515,7 @@ export const CONTACT_INFO = {
   whatsapp: "https://wa.me/447577347804",
 };
 
-// ===== MARKETS DATA (kept structure, content adapted to Proline) =====
+// ===== MARKETS DATA (kept structure, content adapted to NexTrade) =====
 export const FOREX_PAIRS = [
   {
     pair: "EUR/USD",
@@ -856,8 +856,8 @@ export const ACCOUNT_TYPES = [
     secondaryCta: { label: "More Info", href: "/accounts/ecn-commission-free" },
   },
   {
-    name: "Proline Premium Ac",
-    slug: "proline-premium",
+    name: "NexTrade Premium Ac",
+    slug: "nextrade-premium",
     tagline: "Experience elite trading environment",
     badge: null,
     minDeposit: "$5000",
@@ -873,7 +873,7 @@ export const ACCOUNT_TYPES = [
     ],
     featured: false,
     primaryCta: { label: "Open Your Account", href: "/auth/login" },
-    secondaryCta: { label: "More Info", href: "/accounts/proline-premium" },
+    secondaryCta: { label: "More Info", href: "/accounts/nextrade-premium" },
   },
   {
     name: "Try Demo Ac",
@@ -1147,13 +1147,13 @@ export const REGULATIONS = [
     country: "Multiple Jurisdictions",
     license: "Refer to disclosure",
     description:
-      "Proline Markets operates across multiple jurisdictions. Please refer to the Risk Disclosure and Client Agreement for full details.",
+      "NexTrade operates across multiple jurisdictions. Please refer to the Risk Disclosure and Client Agreement for full details.",
   },
 ];
 
 export const TEAM = [
   {
-    name: "Proline Leadership Team",
+    name: "NexTrade Leadership Team",
     role: "Executive Office",
     bio: "Decades of combined experience across institutional FX and broking.",
   },
@@ -1185,13 +1185,13 @@ export const PARTNERSHIPS = [
   {
     icon: "Share2",
     title: "Affiliate Program",
-    body: "Promote Proline Markets through your website, YouTube, or social media and earn competitive CPA per qualified client.",
+    body: "Promote NexTrade through your website, YouTube, or social media and earn competitive CPA per qualified client.",
     cta: "Join Affiliate Program",
   },
   {
     icon: "Code",
     title: "White Label Solution",
-    body: "Launch your own branded brokerage powered by Proline Markets — full MT5 white label, CRM and payment gateway.",
+    body: "Launch your own branded brokerage powered by NexTrade — full MT5 white label, CRM and payment gateway.",
     cta: "Request White Label Demo",
   },
 ];

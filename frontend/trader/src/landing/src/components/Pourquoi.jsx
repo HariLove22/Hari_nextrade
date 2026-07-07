@@ -17,10 +17,10 @@ export function Pourquoi() {
       >
         <div className="flex flex-col items-center gap-5 mb-14 md:mb-20 text-center">
           <span className="liquid-glass rounded-full px-4 py-1.5 text-xs text-foreground/80">
-            Why Proline Markets
+            Why NexTrade
           </span>
           <BlurText
-            text="Reason For Choosing Proline Markets"
+            text="Reason For Choosing NexTrade"
             as="h2"
             className="font-display uppercase text-4xl md:text-6xl leading-[0.9] tracking-tight max-w-[18ch]"
           />
